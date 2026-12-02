@@ -1,1 +1,1686 @@
-[]
+[
+  {
+    "event_type": "bookings_open",
+    "event_key": "1630949df547608b4e80",
+    "accommodation_id": "angelo-dibona",
+    "accommodation_name": "Rifugio Angelo Dibona",
+    "booking_url": "https://www.rifugiodibona.app/en",
+    "verified_at": "2026-12-02T16:38:46.238156+00:00",
+    "results": [
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-06-26",
+        "check_out": "2027-06-27",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "8 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:08.783185+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-06-27",
+        "check_out": "2027-06-28",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "3 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:10.302260+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-06-28",
+        "check_out": "2027-06-29",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "9 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:11.967656+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-06-29",
+        "check_out": "2027-06-30",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "10 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:13.468942+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-06-30",
+        "check_out": "2027-07-01",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "4 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:14.642286+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-01",
+        "check_out": "2027-07-02",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "7 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:15.791482+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-02",
+        "check_out": "2027-07-03",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "10 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:17.139300+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-03",
+        "check_out": "2027-07-04",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "7 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:18.490863+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-04",
+        "check_out": "2027-07-05",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "5 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:20.217831+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-05",
+        "check_out": "2027-07-06",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "9 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:21.138466+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-06",
+        "check_out": "2027-07-07",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "7 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:22.498604+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-07",
+        "check_out": "2027-07-08",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "10 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:23.793566+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-08",
+        "check_out": "2027-07-09",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "8 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:24.721539+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-09",
+        "check_out": "2027-07-10",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "10 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:25.658648+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-10",
+        "check_out": "2027-07-11",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "8 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:26.650784+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-11",
+        "check_out": "2027-07-12",
+        "party_size": 3,
+        "status": "fully_booked",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official search returned sold_out."
+        ],
+        "offers": [],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:27.762293+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-12",
+        "check_out": "2027-07-13",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "7 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:28.878795+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-13",
+        "check_out": "2027-07-14",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "10 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:29.988895+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-14",
+        "check_out": "2027-07-15",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "5 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:31.127552+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-15",
+        "check_out": "2027-07-16",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "10 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:32.244179+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-16",
+        "check_out": "2027-07-17",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "10 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:33.332162+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-17",
+        "check_out": "2027-07-18",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "8 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:34.247169+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-18",
+        "check_out": "2027-07-19",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "3 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:35.568568+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-19",
+        "check_out": "2027-07-20",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "9 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:36.500909+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-20",
+        "check_out": "2027-07-21",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "5 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:37.602604+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-21",
+        "check_out": "2027-07-22",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "10 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:38.314379+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-22",
+        "check_out": "2027-07-23",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "4 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:39.227642+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-23",
+        "check_out": "2027-07-24",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "10 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:39.950941+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-24",
+        "check_out": "2027-07-25",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "4 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:40.887361+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-25",
+        "check_out": "2027-07-26",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "6 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:41.604774+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-26",
+        "check_out": "2027-07-27",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "7 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:42.369070+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-27",
+        "check_out": "2027-07-28",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "10 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:43.270107+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-28",
+        "check_out": "2027-07-29",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "5 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:44.026939+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-29",
+        "check_out": "2027-07-30",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "10 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:44.776328+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-30",
+        "check_out": "2027-07-31",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "7 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:45.514332+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-31",
+        "check_out": "2027-08-01",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "8 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:46.217607+00:00"
+      }
+    ],
+    "generations": {}
+  },
+  {
+    "event_type": "three_beds_available",
+    "event_key": "a8d74bfd99f7e94eb505",
+    "accommodation_id": "angelo-dibona",
+    "accommodation_name": "Rifugio Angelo Dibona",
+    "booking_url": "https://www.rifugiodibona.app/en",
+    "verified_at": "2026-12-02T16:38:46.238156+00:00",
+    "results": [
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-06-26",
+        "check_out": "2027-06-27",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "8 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:08.783185+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-06-27",
+        "check_out": "2027-06-28",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "3 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:10.302260+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-06-28",
+        "check_out": "2027-06-29",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "9 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:11.967656+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-06-29",
+        "check_out": "2027-06-30",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "10 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:13.468942+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-06-30",
+        "check_out": "2027-07-01",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "4 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:14.642286+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-01",
+        "check_out": "2027-07-02",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "7 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:15.791482+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-02",
+        "check_out": "2027-07-03",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "10 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:17.139300+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-03",
+        "check_out": "2027-07-04",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "7 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:18.490863+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-04",
+        "check_out": "2027-07-05",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "5 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:20.217831+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-05",
+        "check_out": "2027-07-06",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "9 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:21.138466+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-06",
+        "check_out": "2027-07-07",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "7 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:22.498604+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-07",
+        "check_out": "2027-07-08",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "10 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:23.793566+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-08",
+        "check_out": "2027-07-09",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "8 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:24.721539+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-09",
+        "check_out": "2027-07-10",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "10 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:25.658648+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-10",
+        "check_out": "2027-07-11",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "8 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:26.650784+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-12",
+        "check_out": "2027-07-13",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "7 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:28.878795+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-13",
+        "check_out": "2027-07-14",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "10 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:29.988895+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-14",
+        "check_out": "2027-07-15",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "5 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:31.127552+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-15",
+        "check_out": "2027-07-16",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "10 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:32.244179+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-16",
+        "check_out": "2027-07-17",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "10 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:33.332162+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-17",
+        "check_out": "2027-07-18",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "8 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:34.247169+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-18",
+        "check_out": "2027-07-19",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "3 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:35.568568+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-19",
+        "check_out": "2027-07-20",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "9 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:36.500909+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-20",
+        "check_out": "2027-07-21",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "5 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:37.602604+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-21",
+        "check_out": "2027-07-22",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "10 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:38.314379+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-22",
+        "check_out": "2027-07-23",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "4 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:39.227642+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-23",
+        "check_out": "2027-07-24",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "10 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:39.950941+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-24",
+        "check_out": "2027-07-25",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "4 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:40.887361+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-25",
+        "check_out": "2027-07-26",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "6 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:41.604774+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-26",
+        "check_out": "2027-07-27",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "7 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:42.369070+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-27",
+        "check_out": "2027-07-28",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "10 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:43.270107+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-28",
+        "check_out": "2027-07-29",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "5 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:44.026939+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-29",
+        "check_out": "2027-07-30",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "10 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:44.776328+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-30",
+        "check_out": "2027-07-31",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "7 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:45.514332+00:00"
+      },
+      {
+        "accommodation_id": "angelo-dibona",
+        "accommodation_name": "Rifugio Angelo Dibona",
+        "check_in": "2027-07-31",
+        "check_out": "2027-08-01",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiodibona.app/en",
+        "evidence": [
+          "Dibona's official read-only search returned enough inventory for the requested party.",
+          "The checker did not call the separate /api/booking-hold endpoint."
+        ],
+        "offers": [
+          {
+            "description": "8 compatible Dibona room/bed option(s)",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-02T16:38:46.217607+00:00"
+      }
+    ],
+    "generations": {
+      "2027-06-26": 1,
+      "2027-06-27": 1,
+      "2027-06-28": 1,
+      "2027-06-29": 1,
+      "2027-06-30": 1,
+      "2027-07-01": 1,
+      "2027-07-02": 1,
+      "2027-07-03": 1,
+      "2027-07-04": 1,
+      "2027-07-05": 1,
+      "2027-07-06": 1,
+      "2027-07-07": 1,
+      "2027-07-08": 1,
+      "2027-07-09": 1,
+      "2027-07-10": 1,
+      "2027-07-12": 1,
+      "2027-07-13": 1,
+      "2027-07-14": 1,
+      "2027-07-15": 1,
+      "2027-07-16": 1,
+      "2027-07-17": 1,
+      "2027-07-18": 1,
+      "2027-07-19": 1,
+      "2027-07-20": 1,
+      "2027-07-21": 1,
+      "2027-07-22": 1,
+      "2027-07-23": 1,
+      "2027-07-24": 1,
+      "2027-07-25": 1,
+      "2027-07-26": 1,
+      "2027-07-27": 1,
+      "2027-07-28": 1,
+      "2027-07-29": 1,
+      "2027-07-30": 1,
+      "2027-07-31": 1
+    }
+  }
+]
