@@ -4,7 +4,7 @@
 |---|---|---|---:|---:|
 | Rifugio Lavarella | `booking_suedtirol` | `unknown` | 0 | 36 |
 | Rifugio Lagazuoi | `php` | `open` | 0 | 0 |
-| Rifugio Croda da Lago (Palmieri) | `php` | `open` | 10 | 0 |
+| Rifugio Croda da Lago (Palmieri) | `php` | `open` | 8 | 0 |
 | Rifugio Coldai | `php` | `open` | 36 | 0 |
 | Rifugio Carestiato | `php` | `open` | 5 | 0 |
 | Rifugio Pian de Fontana | `unsupported` | `unsupported` | 0 | 0 |
@@ -13,7 +13,7 @@
 | Rifugio Scoiattoli | `scoiattoli` | `open` | 0 | 0 |
 | Rifugio 5 Torri | `unsupported` | `unsupported` | 0 | 0 |
 | Rifugio Nuvolau | `nuvolau` | `not_open` | 0 | 0 |
-| Rifugio Scotoni | `bukly` | `unknown` | 0 | 0 |
+| Rifugio Scotoni | `bukly` | `open` | 1 | 0 |
 | Rifugio Fedare | `unsupported` | `unsupported` | 0 | 0 |
 | Rifugio Fanes | `booking_suedtirol` | `unknown` | 0 | 36 |
 | Rifugio Tissi | `php` | `unknown` | 0 | 0 |
@@ -28,6 +28,6 @@
 
 ## Changes and notifications
 
-- Transition events: 2
-- Notifications: 2
+- Transition events: 1
+- Notifications: 1
 - State saved: yes
