@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "event_type": "three_beds_available",
+    "event_key": "512b8a7292d9569227e5",
+    "accommodation_id": "croda-da-lago",
+    "accommodation_name": "Rifugio Croda da Lago (Palmieri)",
+    "booking_url": "https://www.crodadalago.it/Booking/index.php",
+    "verified_at": "2026-12-12T04:54:21.260354+00:00",
+    "results": [
+      {
+        "accommodation_id": "croda-da-lago",
+        "accommodation_name": "Rifugio Croda da Lago (Palmieri)",
+        "check_in": "2027-07-13",
+        "check_out": "2027-07-14",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.crodadalago.it/Booking/index.php",
+        "evidence": [
+          "Official search returned selectable capacity for 3 people across 1 offer(s).",
+          "The checker stopped before prenotazione2.php; no room was held."
+        ],
+        "offers": [
+          {
+            "description": "Camerata",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-12T04:19:31.623797+00:00"
+      }
+    ],
+    "generations": {
+      "2027-07-13": 2
+    }
+  }
+]
