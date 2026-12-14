@@ -4,7 +4,7 @@
 |---|---|---|---:|---:|
 | Rifugio Lavarella | `booking_suedtirol` | `unknown` | 0 | 36 |
 | Rifugio Lagazuoi | `php` | `open` | 0 | 0 |
-| Rifugio Croda da Lago (Palmieri) | `php` | `open` | 7 | 0 |
+| Rifugio Croda da Lago (Palmieri) | `php` | `open` | 6 | 0 |
 | Rifugio Coldai | `php` | `open` | 36 | 0 |
 | Rifugio Carestiato | `php` | `open` | 4 | 0 |
 | Rifugio Pian de Fontana | `unsupported` | `unsupported` | 0 | 0 |
@@ -17,7 +17,7 @@
 | Rifugio Fedare | `unsupported` | `unsupported` | 0 | 0 |
 | Rifugio Fanes | `booking_suedtirol` | `unknown` | 0 | 36 |
 | Rifugio Tissi | `php` | `unknown` | 0 | 0 |
-| Rifugio Passo Duran (C. Tomè) | `php` | `unknown` | 0 | 0 |
+| Rifugio Passo Duran (C. Tomè) | `php` | `open` | 15 | 0 |
 | Rifugio San Sebastiano | `unsupported` | `unsupported` | 0 | 0 |
 | Rifugio Vazzoler | `php` | `open` | 26 | 0 |
 | Berghotel Passo Giau | `unsupported` | `unsupported` | 0 | 0 |
