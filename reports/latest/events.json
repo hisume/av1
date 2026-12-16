@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "event_type": "three_beds_available",
+    "event_key": "e6349ea23bda674d6d62",
+    "accommodation_id": "carestiato",
+    "accommodation_name": "Rifugio Carestiato",
+    "booking_url": "https://www.rifugiocarestiato.com/Booking/index_en.php",
+    "verified_at": "2026-12-16T18:33:47.845166+00:00",
+    "results": [
+      {
+        "accommodation_id": "carestiato",
+        "accommodation_name": "Rifugio Carestiato",
+        "check_in": "2027-07-10",
+        "check_out": "2027-07-11",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiocarestiato.com/Booking/index_en.php",
+        "evidence": [
+          "Official search returned selectable capacity for 3 people across 1 offer(s).",
+          "The checker stopped before prenotazione2.php; no room was held."
+        ],
+        "offers": [
+          {
+            "description": "Room with 4-5 beds",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-16T18:05:01.961775+00:00"
+      },
+      {
+        "accommodation_id": "carestiato",
+        "accommodation_name": "Rifugio Carestiato",
+        "check_in": "2027-07-27",
+        "check_out": "2027-07-28",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://www.rifugiocarestiato.com/Booking/index_en.php",
+        "evidence": [
+          "Official search returned selectable capacity for 3 people across 1 offer(s).",
+          "The checker stopped before prenotazione2.php; no room was held."
+        ],
+        "offers": [
+          {
+            "description": "Room with 4-5 beds",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-16T18:05:11.881763+00:00"
+      }
+    ],
+    "generations": {
+      "2027-07-10": 3,
+      "2027-07-27": 1
+    }
+  }
+]
