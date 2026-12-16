@@ -6,7 +6,7 @@
 | Rifugio Lagazuoi | `php` | `open` | 0 | 0 |
 | Rifugio Croda da Lago (Palmieri) | `php` | `open` | 6 | 0 |
 | Rifugio Coldai | `php` | `open` | 36 | 0 |
-| Rifugio Carestiato | `php` | `open` | 4 | 0 |
+| Rifugio Carestiato | `php` | `open` | 3 | 0 |
 | Rifugio Pian de Fontana | `unsupported` | `unsupported` | 0 | 0 |
 | Rifugio Averau | `bukly` | `not_open` | 0 | 0 |
 | Rifugio Col Gallina | `bukly` | `not_open` | 0 | 0 |
@@ -19,7 +19,7 @@
 | Rifugio Tissi | `php` | `unknown` | 0 | 0 |
 | Rifugio Passo Duran (C. Tomè) | `php` | `open` | 15 | 0 |
 | Rifugio San Sebastiano | `unsupported` | `unsupported` | 0 | 0 |
-| Rifugio Vazzoler | `php` | `open` | 27 | 0 |
+| Rifugio Vazzoler | `php` | `open` | 26 | 0 |
 | Berghotel Passo Giau | `unsupported` | `unsupported` | 0 | 0 |
 | Malga Giau | `unsupported` | `unsupported` | 0 | 0 |
 | Rifugio Angelo Dibona | `dibona` | `open` | 34 | 0 |
