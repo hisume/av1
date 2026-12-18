@@ -4,7 +4,7 @@
 |---|---|---|---:|---:|
 | Rifugio Lavarella | `booking_suedtirol` | `unknown` | 0 | 36 |
 | Rifugio Lagazuoi | `php` | `open` | 0 | 0 |
-| Rifugio Croda da Lago (Palmieri) | `php` | `open` | 6 | 0 |
+| Rifugio Croda da Lago (Palmieri) | `php` | `open` | 5 | 0 |
 | Rifugio Coldai | `php` | `open` | 36 | 0 |
 | Rifugio Carestiato | `php` | `open` | 4 | 0 |
 | Rifugio Pian de Fontana | `unsupported` | `unsupported` | 0 | 0 |
