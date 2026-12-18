@@ -17,17 +17,17 @@
 | Rifugio Fedare | `unsupported` | `unsupported` | 0 | 0 |
 | Rifugio Fanes | `booking_suedtirol` | `unknown` | 0 | 36 |
 | Rifugio Tissi | `php` | `unknown` | 0 | 0 |
-| Rifugio Passo Duran (C. Tomè) | `php` | `open` | 15 | 0 |
+| Rifugio Passo Duran (C. Tomè) | `php` | `open` | 16 | 0 |
 | Rifugio San Sebastiano | `unsupported` | `unsupported` | 0 | 0 |
 | Rifugio Vazzoler | `php` | `open` | 25 | 0 |
 | Berghotel Passo Giau | `unsupported` | `unsupported` | 0 | 0 |
 | Malga Giau | `unsupported` | `unsupported` | 0 | 0 |
-| Rifugio Angelo Dibona | `dibona` | `open` | 34 | 0 |
+| Rifugio Angelo Dibona | `dibona` | `open` | 32 | 0 |
 | Rifugio Passo Valparola | `unsupported` | `unsupported` | 0 | 0 |
 | Rifugio Sommariva al Pramperet | `unsupported` | `unsupported` | 0 | 0 |
 
 ## Changes and notifications
 
-- Transition events: 0
-- Notifications: 0
+- Transition events: 1
+- Notifications: 1
 - State saved: yes

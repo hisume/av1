@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "event_type": "three_beds_available",
+    "event_key": "3c3bf739a8697d8bda62",
+    "accommodation_id": "passo-duran",
+    "accommodation_name": "Rifugio Passo Duran (C. Tomè)",
+    "booking_url": "https://rifugiopassoduran.it/booking/index.php",
+    "verified_at": "2026-12-18T10:21:38.772859+00:00",
+    "results": [
+      {
+        "accommodation_id": "passo-duran",
+        "accommodation_name": "Rifugio Passo Duran (C. Tomè)",
+        "check_in": "2027-07-22",
+        "check_out": "2027-07-23",
+        "party_size": 3,
+        "status": "available_for_three",
+        "booking_url": "https://rifugiopassoduran.it/booking/index.php",
+        "evidence": [
+          "Official search returned selectable capacity for 3 people across 1 offer(s).",
+          "The checker stopped before prenotazione2.php; no room was held."
+        ],
+        "offers": [
+          {
+            "description": "CAMERA PRIVATA San Sebastiano - 4 Posti letto con BAGNO PRIVATO",
+            "max_selectable": 3,
+            "price": null
+          }
+        ],
+        "error": null,
+        "screenshot": null,
+        "checked_at": "2026-12-18T10:17:26.238444+00:00"
+      }
+    ],
+    "generations": {
+      "2027-07-22": 1
+    }
+  }
+]
