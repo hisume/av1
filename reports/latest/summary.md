@@ -6,18 +6,18 @@
 | Rifugio Lagazuoi | `php` | `open` | 0 | 0 |
 | Rifugio Croda da Lago (Palmieri) | `php` | `open` | 6 | 0 |
 | Rifugio Coldai | `php` | `open` | 36 | 0 |
-| Rifugio Carestiato | `php` | `open` | 2 | 0 |
+| Rifugio Carestiato | `php` | `open` | 2 | 2 |
 | Rifugio Pian de Fontana | `unsupported` | `unsupported` | 0 | 0 |
 | Rifugio Averau | `bukly` | `not_open` | 0 | 0 |
 | Rifugio Col Gallina | `bukly` | `not_open` | 0 | 0 |
-| Rifugio Scoiattoli | `scoiattoli` | `open` | 0 | 0 |
+| Rifugio Scoiattoli | `scoiattoli` | `open` | 0 | 2 |
 | Rifugio 5 Torri | `unsupported` | `unsupported` | 0 | 0 |
 | Rifugio Nuvolau | `nuvolau` | `not_open` | 0 | 0 |
 | Rifugio Scotoni | `bukly` | `unknown` | 0 | 36 |
 | Rifugio Fedare | `unsupported` | `unsupported` | 0 | 0 |
 | Rifugio Fanes | `booking_suedtirol` | `unknown` | 0 | 0 |
 | Rifugio Tissi | `php` | `unknown` | 0 | 0 |
-| Rifugio Passo Duran (C. Tomè) | `php` | `open` | 12 | 0 |
+| Rifugio Passo Duran (C. Tomè) | `php` | `open` | 11 | 0 |
 | Rifugio San Sebastiano | `unsupported` | `unsupported` | 0 | 0 |
 | Rifugio Vazzoler | `php` | `open` | 21 | 0 |
 | Berghotel Passo Giau | `unsupported` | `unsupported` | 0 | 0 |
