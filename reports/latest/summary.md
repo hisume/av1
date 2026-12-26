@@ -17,7 +17,7 @@
 | Rifugio Fedare | `unsupported` | `unsupported` | 0 | 0 |
 | Rifugio Fanes | `booking_suedtirol` | `unknown` | 0 | 0 |
 | Rifugio Tissi | `php` | `unknown` | 0 | 0 |
-| Rifugio Passo Duran (C. Tomè) | `php` | `open` | 11 | 0 |
+| Rifugio Passo Duran (C. Tomè) | `php` | `open` | 10 | 0 |
 | Rifugio San Sebastiano | `unsupported` | `unsupported` | 0 | 0 |
 | Rifugio Vazzoler | `php` | `open` | 21 | 0 |
 | Berghotel Passo Giau | `unsupported` | `unsupported` | 0 | 0 |
