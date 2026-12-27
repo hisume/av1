@@ -19,7 +19,7 @@
 | Rifugio Tissi | `php` | `unknown` | 0 | 0 |
 | Rifugio Passo Duran (C. Tomè) | `php` | `open` | 10 | 0 |
 | Rifugio San Sebastiano | `unsupported` | `unsupported` | 0 | 0 |
-| Rifugio Vazzoler | `php` | `open` | 21 | 0 |
+| Rifugio Vazzoler | `php` | `open` | 20 | 0 |
 | Berghotel Passo Giau | `unsupported` | `unsupported` | 0 | 0 |
 | Malga Giau | `unsupported` | `unsupported` | 0 | 0 |
 | Rifugio Angelo Dibona | `dibona` | `open` | 29 | 0 |
