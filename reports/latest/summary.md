@@ -22,7 +22,7 @@
 | Rifugio Vazzoler | `php` | `open` | 20 | 0 |
 | Berghotel Passo Giau | `unsupported` | `unsupported` | 0 | 0 |
 | Malga Giau | `unsupported` | `unsupported` | 0 | 0 |
-| Rifugio Angelo Dibona | `dibona` | `open` | 29 | 0 |
+| Rifugio Angelo Dibona | `dibona` | `open` | 28 | 0 |
 | Rifugio Passo Valparola | `unsupported` | `unsupported` | 0 | 0 |
 | Rifugio Sommariva al Pramperet | `unsupported` | `unsupported` | 0 | 0 |
 
