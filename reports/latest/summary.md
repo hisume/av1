@@ -4,7 +4,7 @@
 |---|---|---|---:|---:|
 | Rifugio Lavarella | `booking_suedtirol` | `unknown` | 0 | 0 |
 | Rifugio Lagazuoi | `php` | `open` | 0 | 0 |
-| Rifugio Croda da Lago (Palmieri) | `php` | `open` | 4 | 0 |
+| Rifugio Croda da Lago (Palmieri) | `php` | `open` | 3 | 0 |
 | Rifugio Coldai | `php` | `open` | 36 | 0 |
 | Rifugio Carestiato | `php` | `open` | 1 | 0 |
 | Rifugio Pian de Fontana | `unsupported` | `unsupported` | 0 | 0 |
@@ -22,7 +22,7 @@
 | Rifugio Vazzoler | `php` | `open` | 20 | 0 |
 | Berghotel Passo Giau | `unsupported` | `unsupported` | 0 | 0 |
 | Malga Giau | `unsupported` | `unsupported` | 0 | 0 |
-| Rifugio Angelo Dibona | `dibona` | `open` | 29 | 0 |
+| Rifugio Angelo Dibona | `dibona` | `open` | 28 | 0 |
 | Rifugio Passo Valparola | `unsupported` | `unsupported` | 0 | 0 |
 | Rifugio Sommariva al Pramperet | `unsupported` | `unsupported` | 0 | 0 |
 
