@@ -6,7 +6,7 @@
 | Rifugio Lagazuoi | `php` | `open` | 0 | 0 |
 | Rifugio Croda da Lago (Palmieri) | `php` | `open` | 4 | 0 |
 | Rifugio Coldai | `php` | `open` | 36 | 0 |
-| Rifugio Carestiato | `php` | `open` | 2 | 0 |
+| Rifugio Carestiato | `php` | `open` | 1 | 0 |
 | Rifugio Pian de Fontana | `unsupported` | `unsupported` | 0 | 0 |
 | Rifugio Averau | `bukly` | `not_open` | 0 | 0 |
 | Rifugio Col Gallina | `bukly` | `not_open` | 0 | 0 |
