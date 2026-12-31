@@ -2,7 +2,7 @@
 
 | Accommodation | Adapter | Booking opening | Available nights | Errors |
 |---|---|---|---:|---:|
-| Rifugio Lavarella | `booking_suedtirol` | `unknown` | 0 | 0 |
+| Rifugio Lavarella | `booking_suedtirol` | `unknown` | 0 | 36 |
 | Rifugio Lagazuoi | `php` | `open` | 0 | 0 |
 | Rifugio Croda da Lago (Palmieri) | `php` | `open` | 3 | 0 |
 | Rifugio Coldai | `php` | `open` | 36 | 0 |
