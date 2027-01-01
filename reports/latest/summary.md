@@ -2,7 +2,7 @@
 
 | Accommodation | Adapter | Booking opening | Available nights | Errors |
 |---|---|---|---:|---:|
-| Rifugio Lavarella | `booking_suedtirol` | `unknown` | 0 | 36 |
+| Rifugio Lavarella | `booking_suedtirol` | `unknown` | 0 | 0 |
 | Rifugio Lagazuoi | `php` | `open` | 0 | 0 |
 | Rifugio Croda da Lago (Palmieri) | `php` | `open` | 3 | 0 |
 | Rifugio Coldai | `php` | `open` | 36 | 0 |
@@ -12,7 +12,7 @@
 | Rifugio Col Gallina | `bukly` | `not_open` | 0 | 0 |
 | Rifugio Scoiattoli | `scoiattoli` | `open` | 0 | 0 |
 | Rifugio 5 Torri | `unsupported` | `unsupported` | 0 | 0 |
-| Rifugio Nuvolau | `nuvolau` | `not_open` | 0 | 0 |
+| Rifugio Nuvolau | `nuvolau` | `open` | 0 | 0 |
 | Rifugio Scotoni | `bukly` | `unknown` | 0 | 36 |
 | Rifugio Fedare | `unsupported` | `unsupported` | 0 | 0 |
 | Rifugio Fanes | `booking_suedtirol` | `unknown` | 0 | 0 |
@@ -28,6 +28,6 @@
 
 ## Changes and notifications
 
-- Transition events: 0
-- Notifications: 0
+- Transition events: 1
+- Notifications: 1
 - State saved: yes
