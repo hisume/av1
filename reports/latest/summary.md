@@ -2,7 +2,7 @@
 
 | Accommodation | Adapter | Booking opening | Available nights | Errors |
 |---|---|---|---:|---:|
-| Rifugio Lavarella | `booking_suedtirol` | `unknown` | 0 | 0 |
+| Rifugio Lavarella | `booking_suedtirol` | `unknown` | 0 | 36 |
 | Rifugio Lagazuoi | `php` | `unknown` | 0 | 0 |
 | Rifugio Croda da Lago (Palmieri) | `php` | `unknown` | 0 | 0 |
 | Rifugio Coldai | `php` | `unknown` | 0 | 0 |
@@ -15,9 +15,9 @@
 | Rifugio Nuvolau | `nuvolau` | `open` | 0 | 0 |
 | Rifugio Scotoni | `bukly` | `unknown` | 0 | 36 |
 | Rifugio Fedare | `unsupported` | `unsupported` | 0 | 0 |
-| Rifugio Fanes | `booking_suedtirol` | `unknown` | 0 | 0 |
+| Rifugio Fanes | `booking_suedtirol` | `unknown` | 0 | 36 |
 | Rifugio Tissi | `php` | `unknown` | 0 | 0 |
-| Rifugio Passo Duran (C. Tomè) | `php` | `open` | 10 | 0 |
+| Rifugio Passo Duran (C. Tomè) | `php` | `unknown` | 0 | 0 |
 | Rifugio San Sebastiano | `unsupported` | `unsupported` | 0 | 0 |
 | Rifugio Vazzoler | `php` | `unknown` | 0 | 0 |
 | Berghotel Passo Giau | `unsupported` | `unsupported` | 0 | 0 |
